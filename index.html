@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small pages for messy spreadsheets</title>
+<meta name="description" content="Thirty-six single-purpose pages for spreadsheet files: a CSV that survives Excel, mixed dates, joining and stacking files, phone numbers, names, totals that do not add up. Each one runs in the browser and nothing is uploaded.">
+<style>
+:root{--ink:#14181d;--muted:#5d6672;--line:#e2e6ea;--accent:#111827;--bg:#f7f8f9;--card:#fff}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:880px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:clamp(28px,4.4vw,40px);line-height:1.12;margin:0 0 14px;letter-spacing:-.02em}
+.lede{color:var(--muted);margin:0 0 12px;max-width:64ch}
+.meta{color:var(--muted);font-size:14px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:#9aa4b1;transform:translateY(-1px)}
+a.card h2{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+a.card p{margin:0;color:var(--muted);font-size:14px}
+a.card span{display:inline-block;margin-top:12px;font-size:13px;color:var(--accent);font-weight:600}
+footer{margin-top:44px;color:var(--muted);font-size:13px;line-height:1.7;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Small pages for messy spreadsheets</h1>
+  <p class="lede">Thirty-six single-purpose pages for the spreadsheet jobs that get done by hand every week: a file Excel opens correctly, one date format, two files joined, a list of addresses cleaned, a file reshaped to the columns a client asked for.</p>
+  <p class="meta">Each one runs in the tab. No account, no upload, nothing sent to a server, free, and your file never leaves your device.</p>
+
+  <div class="grid">
+    <a class="card" href="https://mr-noor-aldeen.github.io/excelproof-csv/">
+      <h2>CSV that survives Excel</h2>
+      <p>Keeps the leading zeros, the long invoice numbers, the dates you wrote and the accents, so the file opens as written.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/datefix-csv/">
+      <h2>Fix a column of mixed dates</h2>
+      <p>Turns 12/03/2026, 3 Mar 2026, 45363 and 2026-02-28 into one ISO date, and marks the values that could be read two ways.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/sheetmerge/">
+      <h2>Join two CSV files</h2>
+      <p>Pull columns from one file into another by a key column, and see how many rows did not match before you trust the result.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/emailclean/">
+      <h2>Clean an email list</h2>
+      <p>Removes duplicates the way mail providers see them, names every entry it dropped and why, flags role mailboxes and typos.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/headermap/">
+      <h2>Reshape a CSV to a template</h2>
+      <p>Paste the header a client or portal demands and get the file in that order, with blanks where you have no data.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/dupefinder/">
+      <h2>Find duplicate rows</h2>
+      <p>Choose the columns that make a row the same row, see the groups that repeat, and take back a file with the copies gone.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/numberfix/">
+      <h2>Turn written money into numbers</h2>
+      <p>$1,240.50, 1.240,50 &euro;, (500) and 12% in one column, turned into plain numbers, with anything unreadable named.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/sheetdiff/">
+      <h2>What changed between two files</h2>
+      <p>Compare last week's export with this week's: new rows, rows that disappeared, and the cells that changed.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/splitmerge/">
+      <h2>Split a column, or join columns back</h2>
+      <p>"Smith, Ali" into first and last name, or three address columns into one line, using the separator you pick.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/groupby/">
+      <h2>Group rows and total them</h2>
+      <p>One row per region, customer or month, with a count and a real total, and a note on every cell it could not read as a number.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/rowfilter/">
+      <h2>Keep the rows that match</h2>
+      <p>Filter by a column, a condition and a value, combine several with and/or, and download only the rows you kept.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/multisort/">
+      <h2>Sort by several columns</h2>
+      <p>City, then amount largest first, then date. Numbers compare as numbers and blanks stay at the bottom.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/findreplace/">
+      <h2>Find and replace, with the changes on show</h2>
+      <p>Replace a name or a code across one column or every column, with every change listed before you download.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/json2csv/">
+      <h2>JSON to CSV, nested objects flattened</h2>
+      <p>Paste an API response: nested objects become dotted columns, lists become one cell, missing fields stay blank.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/csv2json/">
+      <h2>CSV to JSON</h2>
+      <p>One object per row, numbers as numbers, leading zeros kept as text, and dotted headers optionally nested.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/texttrim/">
+      <h2>Clean the characters you cannot see</h2>
+      <p>Non-breaking spaces, zero-width characters, stray tabs and curly quotes, removed with every change shown.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/casefix/">
+      <h2>Change case without breaking the names</h2>
+      <p>Upper, lower, title or sentence case on a column, with O'Brien, Anne-Marie and McDonald handled.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/extract/">
+      <h2>Pull the contacts out of a text column</h2>
+      <p>Email addresses, phone numbers, links and dates lifted out of notes into their own columns.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/listmatch/">
+      <h2>Compare two lists</h2>
+      <p>What is in both, what is only in the first, what is only in the second, with repeats counted.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/fixedwidth/">
+      <h2>Fixed-width text to CSV</h2>
+      <p>Old reports lined up with spaces: the column cuts are worked out from the text and drawn on a ruler.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/delimswitch/">
+      <h2>Change the delimiter</h2>
+      <p>Tab separated pastes, semicolon exports and pipe dumps into a comma CSV, or back, with the quoting kept right.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/idpad/">
+      <h2>Make every ID the same length</h2>
+      <p>Pad with zeros or cut to fit, keeping the end or the start, with every change listed.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/blankrows/">
+      <h2>Remove blank rows and empty columns</h2>
+      <p>The rows with nothing in them and the columns with a header and no data, or only the rows with no value in a key column.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/phonefix/">
+      <h2>Every phone number in one format</h2>
+      <p>Brackets, dashes, a leading zero, a double-zero prefix, a country code, an extension: all of it rewritten to one format, with the rows it could not read named.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/templatecsv/">
+      <h2>A blank CSV template from a list of headers</h2>
+      <p>Type the columns an import asks for, or take the header row out of an existing file, and get a blank file with exactly those columns, in the separator Excel wants.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/mdtable/">
+      <h2>Markdown table to CSV, and back</h2>
+      <p>A table pasted out of a wiki or a README becomes a file you can open in a spreadsheet, and a CSV becomes a table with the pipes and the alignment row.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/percentfix/">
+      <h2>Percentages, fractions and ratios as numbers</h2>
+      <p>12.5%, 3/4, 1:4, one in four, 1.234,5 %: one column of shares read as plain decimals a formula can use, with the rows it could not read named.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/namesplit/">
+      <h2>Split a name column, or join one</h2>
+      <p>One column of written names into first, middle, last and suffix, with van der kept together and one-word cells reported, or those columns joined back into one name.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/indexdrop/">
+      <h2>Drop the index column an export leaves behind</h2>
+      <p>Unnamed: 0, Index, level_0: the counting column a pandas or Excel export adds, found and removed before it becomes a field in someone's database.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/stackcsv/">
+      <h2>Stack several CSV files into one</h2>
+      <p>Twelve monthly exports into one file with a single header row, columns matched by name even when the files order them differently.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/raggedrows/">
+      <h2>Find the rows whose column count is wrong</h2>
+      <p>The rows holding too few or too many values for the header, named by row number, with the extra values shown before anything is trimmed.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/boolfix/">
+      <h2>One value for yes and no</h2>
+      <p>Yes, TRUE, Y, 1, on and their opposites turned into one value in a column, so a flag imports as a flag instead of a mix of text and numbers.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/transposecsv/">
+      <h2>Flip a table: rows become columns</h2>
+      <p>A table built the wrong way round, months down the side and regions across the top, turned over so a chart or an import takes it.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/splitcolumn/">
+      <h2>Split one column into several</h2>
+      <p>An address with commas in one cell, a list of tags in another: split on the separator that is already there, with a limit that keeps the rest.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/unpivot/">
+      <h2>Wide to long: one row per value</h2>
+      <p>A column per month turned into a row per month, with the columns that identify the record kept on every line, for a chart, a pivot or a database.</p>
+      <span>Open the tool</span>
+    </a>
+    <a class="card" href="https://mr-noor-aldeen.github.io/sumcheck/">
+      <h2>Do the totals add up?</h2>
+      <p>Every row checked against the columns that should make its total, with the rows that are off named by row number and the difference beside them.</p>
+      <span>Open the tool</span>
+    </a>
+  </div>
+
+  <footer>
+    Everything here is a static page with no dependencies. Source for each page is on GitHub under the same name, with the checks in <span style="font-family:ui-monospace,Menlo,monospace">test.js</span>. Thirty-six pages, 939 checks: clone any repository and run <span style="font-family:ui-monospace,Menlo,monospace">node test.js</span> in it, with nothing to install. Verified 2026-12-25.
+  </footer>
+</main>
+</body>
+</html>
